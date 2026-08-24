@@ -1,0 +1,19 @@
+{
+  "id": "ed20be00-4bc6-4b64-bdbc-2c3e4f45a3a0",
+  "name": "test_image",
+  "status": "input_uploaded",
+  "created_at": "2026-08-24T11:52:28.169828+00:00",
+  "files": [
+    {
+      "id": "40f6dd76-c1ad-4aa6-90ef-22fb325e0a68",
+      "original_name": "test_image.jpg",
+      "stored_name": "40f6dd76-c1ad-4aa6-90ef-22fb325e0a68.jpg",
+      "extension": ".jpg",
+      "size_bytes": 14988
+    }
+  ],
+  "reconstruction": {
+    "mode": null,
+    "status": "not_started"
+  }
+}

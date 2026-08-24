@@ -1,0 +1,19 @@
+{
+  "id": "e032b5a2-d5f7-48e2-bfff-4929b16ea7fa",
+  "name": "AI Car Reconstruction",
+  "status": "input_uploaded",
+  "created_at": "2026-08-24T10:39:50.602939+00:00",
+  "files": [
+    {
+      "id": "f592d303-f35a-4cbe-8b22-ae94d7fce7b3",
+      "original_name": "test_image.jpg",
+      "stored_name": "f592d303-f35a-4cbe-8b22-ae94d7fce7b3.jpg",
+      "extension": ".jpg",
+      "size_bytes": 14988
+    }
+  ],
+  "reconstruction": {
+    "mode": null,
+    "status": "not_started"
+  }
+}

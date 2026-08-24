@@ -1,0 +1,19 @@
+{
+  "id": "669d7785-13d9-4031-b796-943bd476b406",
+  "name": "First Omni3D Test",
+  "status": "input_uploaded",
+  "created_at": "2026-08-23T16:48:30.946595+00:00",
+  "files": [
+    {
+      "id": "8d44d7a8-791d-435b-a284-747caf76b072",
+      "original_name": "84f94fb006e8bd6fd198ed7a05a586f6.jpg",
+      "stored_name": "8d44d7a8-791d-435b-a284-747caf76b072.jpg",
+      "extension": ".jpg",
+      "size_bytes": 172938
+    }
+  ],
+  "reconstruction": {
+    "mode": null,
+    "status": "not_started"
+  }
+}

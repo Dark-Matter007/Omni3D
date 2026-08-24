@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated reconstruction outputs
+reconstruction_engine/outputs/
+projects/*/outputs/
+
+# Generated test downloads
+test_model.glb
+test_preview.png
+preview_test.png
+model_test.glb
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large generated 3D assets
+*.blend1
+
+id.txt
+
+# Uploaded input images/videos
+projects/*/uploads/
